@@ -128,6 +128,69 @@ http://localhost:8501
 - Add chat-memory persistence
 - Add streaming responses
 - Deploy the app to Streamlit Community Cloud
+## 🌐 Deployment with Streamlit Community Cloud
+
+This chatbot can be deployed on Streamlit Community Cloud.
+
+### 1. Push the project to GitHub
+
+Make sure these files are included in your repository:
+
+```text
+app.py
+agent.py
+ingest.py
+faiss_index/
+sample_docs/
+pyproject.toml
+uv.lock
+requirements.txt
+```
+
+Do not upload your `.env` file.
+
+### 2. Remove Windows-only dependencies
+
+Streamlit Community Cloud runs on Linux. Do not include `pywin32` in `pyproject.toml`, `uv.lock`, or `requirements.txt`.
+
+Remove it locally with:
+
+```bash
+uv remove pywin32
+```
+
+### 3. Create the Streamlit app
+
+1. Visit [Streamlit Community Cloud](https://share.streamlit.io/).
+2. Sign in with GitHub.
+3. Click **Create app**.
+4. Select this repository and the `main` branch.
+5. Set the main file path to:
+
+```text
+app.py
+```
+
+6. In **Advanced settings**, select Python **3.12**.
+
+### 4. Add secrets securely
+
+In Streamlit's **Secrets** field, add:
+
+```toml
+GOOGLE_API_KEY = "your_google_api_key"
+GROQ_API_KEY = "your_groq_api_key"
+```
+
+Never add API keys directly to source code, notebooks, or GitHub.
+
+After deployment, Streamlit provides a public URL that you can share.
+
+## 🔗 Live Demo
+
+Try the deployed chatbot here:
+
+[Open LangGraph RAG Chatbot](https://langgraph-rag-chatbot.streamlit.app)
 
 ## License
 
