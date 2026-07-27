@@ -1,0 +1,51 @@
+Artificial Intelligence (AI)
+
+Artificial Intelligence (AI) is a branch of computer science that focuses on creating systems capable of performing tasks that normally require human intelligence. These tasks include learning, reasoning, problem-solving, language understanding, perception, and decision-making.
+
+Machine Learning
+
+Machine Learning (ML) is a subset of AI that enables computers to learn from data without being explicitly programmed. Instead of following fixed rules, machine learning algorithms identify patterns in data and improve their performance over time. Examples include spam email detection, recommendation systems, and image recognition.
+
+Deep Learning
+
+Deep Learning is a specialized area of machine learning that uses artificial neural networks with multiple layers. These models excel at processing large amounts of data and are widely used for computer vision, speech recognition, and natural language processing.
+
+Natural Language Processing
+
+Natural Language Processing (NLP) enables computers to understand, interpret, and generate human language. NLP powers applications such as chatbots, language translation, text summarization, sentiment analysis, and virtual assistants.
+
+Generative AI
+
+Generative AI refers to AI models capable of creating new content such as text, images, music, code, and videos. Large Language Models (LLMs) like GPT and Gemini are examples of generative AI systems that generate human-like responses based on user prompts.
+
+Large Language Models
+
+Large Language Models (LLMs) are deep learning models trained on vast amounts of text data. They learn grammar, facts, reasoning patterns, and contextual relationships between words. Popular LLMs include GPT, Gemini, Claude, and Llama.
+
+Embeddings
+
+Embeddings are numerical vector representations of text, images, or other data. Similar pieces of information have similar embeddings, making them useful for semantic search, document retrieval, recommendation systems, and Retrieval-Augmented Generation (RAG).
+
+Vector Databases
+
+Vector databases store embeddings instead of plain text. They enable efficient similarity search by finding vectors that are closest to a user's query. Popular vector databases include FAISS, Pinecone, Chroma, Milvus, and Weaviate.
+
+Retrieval-Augmented Generation (RAG)
+
+RAG combines document retrieval with Large Language Models. Instead of relying only on the model's internal knowledge, RAG first retrieves relevant information from a document collection and then uses that information to generate an accurate response. This approach improves factual accuracy and allows AI systems to answer questions about private or domain-specific data.
+
+LangChain
+
+LangChain is an open-source framework for building applications powered by Large Language Models. It provides tools for prompt management, document loading, retrieval, memory, agents, and integrations with many AI providers.
+
+LangGraph
+
+LangGraph extends LangChain by allowing developers to build AI workflows as graphs. It supports state management, conditional branching, multi-agent systems, looping, and human-in-the-loop interactions, making it suitable for complex AI applications.
+
+Applications of AI
+
+Artificial Intelligence is widely used in healthcare, finance, education, manufacturing, cybersecurity, autonomous vehicles, customer support, and software development. AI helps automate repetitive tasks, improve decision-making, and enhance user experiences.
+
+Ethical Considerations
+
+As AI becomes more powerful, ethical concerns become increasingly important. These include fairness, transparency, privacy, security, bias in training data, and responsible deployment. Organizations should ensure AI systems are developed and used responsibly.
